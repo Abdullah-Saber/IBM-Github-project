@@ -1,0 +1,9 @@
+number          : 14687
+state           : open
+title           : Fix typo in README
+html_url        : https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/14687
+head_repository : Abdullah-Saber/mcino-Introduction-to-Git-and-GitHub
+base_repository : ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub
+fork            : True
+mergeable       : True
+changed_files   : 1

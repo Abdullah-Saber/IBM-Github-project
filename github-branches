@@ -1,0 +1,30 @@
+git branch -vv
+git branch -a
+git status
+
+
+
+Commands:
+git branch -vv
+git branch -a
+git status
+
+Output:
+
+ git branch -vv
+  bug-fix-typo 048cc34 [origin/bug-fix-typo] Fix typo in README description
+* main         048cc34 [origin/main: ahead 1] Fix typo in README description
+
+ git branch -a
+  bug-fix-typo
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
+
+ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
